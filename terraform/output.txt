@@ -1,0 +1,1 @@
+Terraform worked for SRE Capstone Project! Cluster: sre-cluster
